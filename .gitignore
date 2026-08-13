@@ -1,0 +1,52 @@
+# Node dependencies
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# Môi trường (Environment variables) - Rất quan trọng để bảo mật
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Trình soạn thảo mã (IDEs)
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS metadata
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Android build
+android/app/build/
+android/app/src/main/assets/
+android/.gradle/
+android/local.properties
+*.jks
+
+# iOS build
+ios/Pods/
+ios/build/
+ios/Index/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.mobileprovision
+*.p8
+*.p12
+*.key
+
+# Bỏ qua các file cache của Metro Bundler
+.metro-health-check*

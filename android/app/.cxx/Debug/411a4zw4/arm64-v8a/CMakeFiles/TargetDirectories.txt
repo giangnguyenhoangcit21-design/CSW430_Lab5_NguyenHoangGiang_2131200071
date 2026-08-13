@@ -1,0 +1,12 @@
+D:/CSW430/Lab5/Lab5/android/app/.cxx/Debug/411a4zw4/arm64-v8a/CMakeFiles/appmodules.dir
+D:/CSW430/Lab5/Lab5/android/app/.cxx/Debug/411a4zw4/arm64-v8a/CMakeFiles/edit_cache.dir
+D:/CSW430/Lab5/Lab5/android/app/.cxx/Debug/411a4zw4/arm64-v8a/CMakeFiles/rebuild_cache.dir
+D:/CSW430/Lab5/Lab5/android/app/.cxx/Debug/411a4zw4/arm64-v8a/AsyncStorageSpec_autolinked_build/CMakeFiles/react_codegen_AsyncStorageSpec.dir
+D:/CSW430/Lab5/Lab5/android/app/.cxx/Debug/411a4zw4/arm64-v8a/AsyncStorageSpec_autolinked_build/CMakeFiles/edit_cache.dir
+D:/CSW430/Lab5/Lab5/android/app/.cxx/Debug/411a4zw4/arm64-v8a/AsyncStorageSpec_autolinked_build/CMakeFiles/rebuild_cache.dir
+D:/CSW430/Lab5/Lab5/android/app/.cxx/Debug/411a4zw4/arm64-v8a/safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir
+D:/CSW430/Lab5/Lab5/android/app/.cxx/Debug/411a4zw4/arm64-v8a/safeareacontext_autolinked_build/CMakeFiles/edit_cache.dir
+D:/CSW430/Lab5/Lab5/android/app/.cxx/Debug/411a4zw4/arm64-v8a/safeareacontext_autolinked_build/CMakeFiles/rebuild_cache.dir
+D:/CSW430/Lab5/Lab5/android/app/.cxx/Debug/411a4zw4/arm64-v8a/rnscreens_autolinked_build/CMakeFiles/react_codegen_rnscreens.dir
+D:/CSW430/Lab5/Lab5/android/app/.cxx/Debug/411a4zw4/arm64-v8a/rnscreens_autolinked_build/CMakeFiles/edit_cache.dir
+D:/CSW430/Lab5/Lab5/android/app/.cxx/Debug/411a4zw4/arm64-v8a/rnscreens_autolinked_build/CMakeFiles/rebuild_cache.dir
